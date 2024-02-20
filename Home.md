@@ -1,13 +1,12 @@
 Host: prod-3scale-bd01                     
-IP Aplicação:10.1.19.130: 10050
-SGBD:
-Versão:
-Nome do banco:
-Nome do host:
-DNS Banco:
-SO:
-Nome da Aplicação:
-conectada:
+IP Aplicação:10.1.19.130: 10050 
+SGBD: 
+Versão: 
+Nome do banco: 
+Nome do host: 
+DNS Banco: 
+SO: 
+Nome da Aplicação conectada: 
 DNS Aplicação:
 
 Host: prod_casacivil-bd                    
@@ -18,8 +17,7 @@ Nome do banco:
 Nome do host:
 DNS Banco:
 SO:
-Nome da Aplicação:
-conectada:
+Nome da Aplicação conectada:
 DNS Aplicação:
 
 Host: prod-comum-bd01                   
