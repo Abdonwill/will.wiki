@@ -1,6 +1,5 @@
 Host: prod-3scale-bd01                     
 IP Aplicação:10.1.19.130: 10050
-
 SGBD:
 Versão:
 Nome do banco:
